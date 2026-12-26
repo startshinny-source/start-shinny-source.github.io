@@ -212,6 +212,7 @@ main:focus {
     font-family: var(--serif);
     font-size: 1.125rem;
     font-style: italic;
+    font-variant-numeric: lining-nums;
     font-weight: 500;
     letter-spacing: 0;
     text-transform: none;
@@ -346,7 +347,7 @@ section[id] {
     position: absolute;
     inset: 0;
     border-bottom: 1px solid var(--line);
-    background: rgba(246, 243, 236, 0.86);
+    background: rgba(246, 243, 236, 0.93);
     -webkit-backdrop-filter: saturate(160%) blur(16px);
     backdrop-filter: saturate(160%) blur(16px);
     opacity: 0;
@@ -498,10 +499,9 @@ section[id] {
 
 .hero-facts {
     display: grid;
-    grid-template-columns: repeat(3, auto);
-    justify-content: start;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 1.5rem clamp(1.5rem, 3.5vw, 3rem);
-    max-width: 34rem;
+    max-width: 33rem;
     margin-top: clamp(3rem, 5vw, 4.5rem);
     padding-top: 1.75rem;
     border-top: 1px solid var(--line);
@@ -518,11 +518,11 @@ section[id] {
     font-family: var(--serif);
     font-size: 2rem;
     font-weight: 500;
+    font-variant-numeric: lining-nums;
     line-height: 1;
 }
 
 .fact-label {
-    max-width: 10rem;
     color: var(--ink-faint);
     font-size: 0.8125rem;
     line-height: 1.45;
@@ -762,16 +762,18 @@ section[id] {
 .service-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 1px;
-    border-block: 1px solid var(--line-light);
-    background: var(--line-light);
+    border-top: 1px solid var(--line-light);
 }
 
 .service {
     position: relative;
     padding: clamp(2rem, 3vw, 2.75rem) clamp(1.5rem, 2.5vw, 2.5rem) clamp(2.25rem, 3.5vw, 3.25rem);
-    background: var(--green-800);
+    border-bottom: 1px solid var(--line-light);
     transition: background-color 0.5s var(--ease);
+}
+
+.service:not(:nth-child(3n)) {
+    border-right: 1px solid var(--line-light);
 }
 
 .service::before {
@@ -818,6 +820,7 @@ section[id] {
     font-family: var(--serif);
     font-size: 1.125rem;
     font-style: italic;
+    font-variant-numeric: lining-nums;
 }
 
 .service h3 {
@@ -888,6 +891,7 @@ section[id] {
     font-family: var(--serif);
     font-size: clamp(2.5rem, 2rem + 1.5vw, 3.25rem);
     font-style: italic;
+    font-variant-numeric: lining-nums;
     font-weight: 400;
     line-height: 0.9;
 }
@@ -1331,7 +1335,7 @@ input[type="date"].input::-webkit-calendar-picker-indicator {
 }
 
 .footer-statement {
-    max-width: 14ch;
+    max-width: 20ch;
     color: var(--paper);
     font-family: var(--serif);
     font-size: clamp(2.5rem, 1.6rem + 3.4vw, 4.75rem);
@@ -1666,6 +1670,14 @@ input[type="date"].input::-webkit-calendar-picker-indicator {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
+    .service:not(:nth-child(3n)) {
+        border-right: 0;
+    }
+
+    .service:nth-child(odd) {
+        border-right: 1px solid var(--line-light);
+    }
+
     .visit-media,
     .faq-aside {
         position: static;
@@ -1702,6 +1714,10 @@ input[type="date"].input::-webkit-calendar-picker-indicator {
     .brand-tagline {
         font-size: 0.5625rem;
         letter-spacing: 0.16em;
+    }
+
+    .eyebrow-dot {
+        display: none;
     }
 
     .hero-actions .btn {
@@ -1744,6 +1760,14 @@ input[type="date"].input::-webkit-calendar-picker-indicator {
         grid-template-columns: minmax(0, 1fr);
     }
 
+    .service {
+        padding-inline: 0;
+    }
+
+    .service:nth-child(odd) {
+        border-right: 0;
+    }
+
     .service-top {
         margin-bottom: 2rem;
     }
@@ -1769,7 +1793,8 @@ input[type="date"].input::-webkit-calendar-picker-indicator {
         grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
     }
 
-    .footer-brand {
+    .footer-brand,
+    .footer-grid > :last-child {
         grid-column: 1 / -1;
     }
 }
