@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="3.5 4 33 33">
+    <style>
+        path { fill: none; stroke: #1e3b2e; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+        .veins { stroke-width: 2; }
+        @media (prefers-color-scheme: dark) {
+            path { stroke: #cad9cd; }
+        }
+    </style>
+    <!-- Same ginkgo leaf as the site logo (#i-ginkgo in index.html) -->
+    <path d="M20 24C14.8 22.5 9 18.3 6.6 12.6 10 8.2 15.4 6.3 18.7 7.5L20 11.4l1.3-3.9C24.6 6.3 30 8.2 33.4 12.6 31 18.3 25.2 22.5 20 24Z"/>
+    <path d="M20 24c0 4-.5 8.2-1.8 11.5"/>
+    <path class="veins" d="M20 21.4 12.6 13.2M20 21.4 16.4 10.4M20 21.4l3.6-11M20 21.4l7.4-8.2"/>
+</svg>
