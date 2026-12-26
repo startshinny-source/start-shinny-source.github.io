@@ -4,472 +4,678 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Natucure Acupuncture & Herbal Medicine Clinic</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <meta name="description" content="Natucure Acupuncture & Herbal Medicine Clinic in Ontario, Canada. Acupuncture, herbal medicine, cupping and Traditional Chinese Medicine care, tailored to you.">
+    <meta name="theme-color" content="#f6f3ec">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%231e3b2e'/%3E%3Cpath d='M20 25.5C15 24 9.6 20 7.4 14.6 10.6 10.5 15.7 8.7 18.8 9.8L20 13.5l1.2-3.7c3.1-1.1 8.2.7 11.4 4.8C30.4 20 25 24 20 25.5Z' fill='%23f6f3ec'/%3E%3Cpath d='M20 25.5v6' stroke='%23f6f3ec' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@400;500&display=swap">
     <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <script>document.documentElement.classList.add('js');</script>
 </head>
-<body>
+<body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Icon sprite -->
+    <svg class="sprite" aria-hidden="true" focusable="false">
+        <symbol id="i-ginkgo" viewBox="0 0 40 40">
+            <path d="M20 24C14.8 22.5 9 18.3 6.6 12.6 10 8.2 15.4 6.3 18.7 7.5L20 11.4l1.3-3.9C24.6 6.3 30 8.2 33.4 12.6 31 18.3 25.2 22.5 20 24Z"/>
+            <path d="M20 24c0 4-.5 8.2-1.8 11.5"/>
+            <path d="M20 21.4 12.6 13.2M20 21.4 16.4 10.4M20 21.4l3.6-11M20 21.4l7.4-8.2"/>
+        </symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24">
+            <path d="M4 12h15M13 6l6 6-6 6"/>
+        </symbol>
+        <symbol id="i-arrow-out" viewBox="0 0 24 24">
+            <path d="M7 17 17 7M8 7h9v9"/>
+        </symbol>
+        <symbol id="i-needle" viewBox="0 0 48 48">
+            <rect x="25.35" y="14.8" width="11.3" height="4.4" rx="2.2" transform="rotate(-45 31 17)"/>
+            <circle cx="36.4" cy="11.6" r="1.8"/>
+            <path d="M27 21 13 35"/>
+            <circle cx="11" cy="37" r="4.5"/>
+        </symbol>
+        <symbol id="i-mortar" viewBox="0 0 48 48">
+            <path d="M22.8 22 35 9.8a2.25 2.25 0 0 1 3.2 3.2L29.2 22"/>
+            <path d="M7 22h34"/>
+            <path d="M9 22c0 8.5 6.7 15 15 15s15-6.5 15-15"/>
+            <path d="M19.5 36.6 18 41h12l-1.5-4.4"/>
+        </symbol>
+        <symbol id="i-cup" viewBox="0 0 48 48">
+            <path d="M15 34c-5-2.5-7-7-7-11.5C8 14.5 15 9 24 9s16 5.5 16 13.5c0 4.5-2 9-7 11.5"/>
+            <path d="M5 34h38"/>
+            <path d="M17.5 34c2-4.5 11-4.5 13 0"/>
+            <path d="M14.5 19.5c1.3-3.3 3.7-5.5 6.5-6.5"/>
+        </symbol>
+        <symbol id="i-spine" viewBox="0 0 48 48">
+            <rect x="19.5" y="5.5" width="10" height="4.6" rx="2"/>
+            <rect x="19.6" y="12.9" width="11" height="5" rx="2"/>
+            <rect x="19.2" y="20.7" width="12" height="5.4" rx="2"/>
+            <rect x="18.1" y="28.9" width="13" height="5.8" rx="2"/>
+            <rect x="16.6" y="37.5" width="14" height="6.2" rx="2"/>
+        </symbol>
+        <symbol id="i-apple" viewBox="0 0 48 48">
+            <path d="M24 16c-3.5-2.6-12-3.1-13.5 5.2C9 29 14 39.6 19.5 40.6c2 .3 3-.7 4.5-.7s2.5 1 4.5.7C34 39.6 39 29 37.5 21.2 36 12.9 27.5 13.4 24 16Z"/>
+            <path d="M24 16c0-3.5 1-6 3-8"/>
+            <path d="M25.6 11.4c1.5-3.5 5.4-4.6 8.4-3.6-1 3-4.4 5-8.4 3.6Z"/>
+        </symbol>
+        <symbol id="i-pulse" viewBox="0 0 48 48">
+            <circle cx="24" cy="24" r="16"/>
+            <path d="M8 24h7.5l3-6.5 5 14 3.5-10 2.5 5H40"/>
+        </symbol>
+    </svg>
+
     <!-- Header -->
-    <header>
-        <div class="container header-container">
-            <div class="logo">
-                <div class="logo-icon">
-                    <i class="fas fa-leaf"></i>
-                </div>
-                <div class="logo-text">
-                    <h1>Natucure</h1>
-                    <p>Acupuncture & Herbal Medicine Clinic</p>
-                </div>
-            </div>
-            
-            <button class="mobile-menu-btn" id="mobileMenuBtn">
-                <i class="fas fa-bars"></i>
-            </button>
-            
-            <nav>
-                <ul id="mainNav">
-                    <li><a href="#home">Home</a></li>
+    <header class="site-header" id="siteHeader">
+        <div class="container header-inner">
+            <a href="#top" class="brand">
+                <svg class="i brand-mark" aria-hidden="true"><use href="#i-ginkgo"/></svg>
+                <span class="brand-text">
+                    <span class="brand-name">Natucure</span>
+                    <span class="brand-tagline">Acupuncture &amp; Herbal Medicine</span>
+                </span>
+            </a>
+
+            <nav class="site-nav" id="siteNav" aria-label="Main">
+                <ul class="nav-list">
                     <li><a href="#about">About</a></li>
-                    <li><a href="#services">Services</a></li>
-                    <li><a href="#practitioner">Our Practitioner</a></li>
+                    <li><a href="#treatments">Treatments</a></li>
+                    <li><a href="#practitioner">Practitioner</a></li>
+                    <li><a href="#faq">FAQ</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
+                <a href="#contact" class="btn btn-primary nav-cta">Book a Visit</a>
+                <div class="nav-footer">
+                    <p>Mon–Fri 9:00 a.m.–6:00 p.m.<br>Sat 9:00 a.m.–2:00 p.m.</p>
+                    <p>Ontario, Canada</p>
+                </div>
             </nav>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-controls="siteNav" aria-expanded="false" aria-label="Menu">
+                <span></span>
+                <span></span>
+            </button>
         </div>
     </header>
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-        <div class="container">
-            <h2>Natural Healing for Body and Mind</h2>
-            <p>At Natucure, we blend ancient wisdom with modern practice to provide holistic acupuncture and herbal medicine treatments for your health and wellness.</p>
-            <a href="#contact" class="btn">Book an Appointment</a>
-        </div>
-    </section>
-
-    <!-- Services Section -->
-    <section class="section" id="services">
-        <div class="container">
-            <div class="section-title">
-                <h2>Our Services</h2>
-            </div>
-            
-            <div class="services-grid">
-                <div class="service-card">
-                    <div class="service-icon">
-                        <!-- Thin acupuncture needle icon -->
-                        <svg class="needle-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 64" aria-hidden="true" focusable="false">
-                            <title>Acupuncture needle</title>
-                            <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                                <!-- needle shaft -->
-                                <line x1="12" y1="60" x2="12" y2="10" />
-                                <!-- tapered point -->
-                                <path d="M12 10 L14 6 L12 8 L10 6 Z" />
-                                <!-- wrapped handle -->
-                                <path d="M7 4c1.5-1 4.5-1 6 0" stroke-width="1.2" />
-                            </g>
-                        </svg>
+    <main id="main" tabindex="-1">
+        <!-- Hero -->
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="container hero-inner">
+                <div class="hero-copy">
+                    <p class="eyebrow" data-reveal>Acupuncture &amp; Herbal Medicine <span class="eyebrow-dot" aria-hidden="true"></span> Ontario, Canada</p>
+                    <h1 class="hero-title" id="hero-title" data-reveal style="--d: 1">Natural healing for <em>body and mind</em></h1>
+                    <p class="hero-lead" data-reveal style="--d: 2">At Natucure, we blend ancient wisdom with modern practice to provide holistic acupuncture and herbal medicine treatments for your health and wellness.</p>
+                    <div class="hero-actions" data-reveal style="--d: 3">
+                        <a href="#contact" class="btn btn-primary">Book an Appointment <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                        <a href="#treatments" class="link-arrow">Explore treatments</a>
                     </div>
-                    <div class="service-content">
+                    <ul class="hero-facts" data-reveal style="--d: 4">
+                        <li><span class="fact-value">2010</span><span class="fact-label">Established</span></li>
+                        <li><span class="fact-value">15+</span><span class="fact-label">Years of clinical experience</span></li>
+                        <li><span class="fact-value">Mon–Sat</span><span class="fact-label">Appointments six days a week</span></li>
+                    </ul>
+                </div>
+
+                <div class="hero-visual" data-reveal style="--d: 2">
+                    <div class="hero-arch">
+                        <!-- Placeholder photo (Unsplash, Katherine Hanlon). Replace with your own clinic photography. -->
+                        <img src="https://images.unsplash.com/photo-1598555763574-dca77e10427e?auto=format&fit=crop&crop=focalpoint&fp-x=0.6&fp-y=0.5&q=80&w=1000&h=1250"
+                             srcset="https://images.unsplash.com/photo-1598555763574-dca77e10427e?auto=format&fit=crop&crop=focalpoint&fp-x=0.6&fp-y=0.5&q=80&w=600&h=750 600w,
+                                     https://images.unsplash.com/photo-1598555763574-dca77e10427e?auto=format&fit=crop&crop=focalpoint&fp-x=0.6&fp-y=0.5&q=80&w=1000&h=1250 1000w,
+                                     https://images.unsplash.com/photo-1598555763574-dca77e10427e?auto=format&fit=crop&crop=focalpoint&fp-x=0.6&fp-y=0.5&q=80&w=1400&h=1750 1400w"
+                             sizes="(max-width: 1024px) min(30rem, 100vw), 32rem"
+                             width="1000" height="1250"
+                             alt="Close-up of an acupuncturist's hands placing fine acupuncture needles"
+                             fetchpriority="high">
+                    </div>
+                    <div class="hero-seal" aria-hidden="true">
+                        <svg class="seal-ring" viewBox="0 0 120 120">
+                            <defs>
+                                <path id="seal-path" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/>
+                            </defs>
+                            <text><textPath href="#seal-path" textLength="288">ACUPUNCTURE · HERBAL MEDICINE · SINCE 2010 · </textPath></text>
+                        </svg>
+                        <svg class="i seal-mark"><use href="#i-ginkgo"/></svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Treatments marquee (decorative) -->
+        <div class="marquee" aria-hidden="true">
+            <div class="marquee-track">
+                <span class="marquee-item">Acupuncture</span>
+                <span class="marquee-item">Herbal Medicine</span>
+                <span class="marquee-item">Cupping Therapy</span>
+                <span class="marquee-item">Pain Relief</span>
+                <span class="marquee-item">Nutritional Counseling</span>
+                <span class="marquee-item">Consultation &amp; Diagnosis</span>
+                <span class="marquee-item">Acupuncture</span>
+                <span class="marquee-item">Herbal Medicine</span>
+                <span class="marquee-item">Cupping Therapy</span>
+                <span class="marquee-item">Pain Relief</span>
+                <span class="marquee-item">Nutritional Counseling</span>
+                <span class="marquee-item">Consultation &amp; Diagnosis</span>
+                <span class="marquee-item">Acupuncture</span>
+                <span class="marquee-item">Herbal Medicine</span>
+                <span class="marquee-item">Cupping Therapy</span>
+                <span class="marquee-item">Pain Relief</span>
+                <span class="marquee-item">Nutritional Counseling</span>
+                <span class="marquee-item">Consultation &amp; Diagnosis</span>
+                <span class="marquee-item">Acupuncture</span>
+                <span class="marquee-item">Herbal Medicine</span>
+                <span class="marquee-item">Cupping Therapy</span>
+                <span class="marquee-item">Pain Relief</span>
+                <span class="marquee-item">Nutritional Counseling</span>
+                <span class="marquee-item">Consultation &amp; Diagnosis</span>
+            </div>
+        </div>
+
+        <!-- About -->
+        <section class="section about" id="about" aria-labelledby="about-title">
+            <div class="container">
+                <p class="kicker" data-reveal><span class="kicker-num">01</span>About the clinic</p>
+                <h2 class="section-title about-title" id="about-title" data-reveal style="--d: 1">We believe in treating the root cause of illness, <em>not just the symptoms.</em></h2>
+
+                <div class="about-grid">
+                    <figure class="about-media" data-reveal>
+                        <!-- Placeholder photo (Unsplash, kian zhang). Replace with your own clinic photography. -->
+                        <img src="https://images.unsplash.com/photo-1586768835949-e593c97c8967?auto=format&fit=crop&q=80&w=1200&h=900"
+                             srcset="https://images.unsplash.com/photo-1586768835949-e593c97c8967?auto=format&fit=crop&q=80&w=800&h=600 800w,
+                                     https://images.unsplash.com/photo-1586768835949-e593c97c8967?auto=format&fit=crop&q=80&w=1200&h=900 1200w,
+                                     https://images.unsplash.com/photo-1586768835949-e593c97c8967?auto=format&fit=crop&q=80&w=1600&h=1200 1600w"
+                             sizes="(max-width: 1024px) 100vw, 44rem"
+                             width="1200" height="900"
+                             alt="Dried Chinese herbs arranged on a handwritten prescription, beside a brass scale and a mortar and pestle"
+                             loading="lazy" decoding="async">
+                    </figure>
+                    <div class="about-copy" data-reveal style="--d: 1">
+                        <h3>Holistic healing since 2010</h3>
+                        <p>Natucure Acupuncture &amp; Herbal Medicine Clinic was founded with a vision to bring authentic Traditional Chinese Medicine to our community. Our practitioner has over 15 years of experience in acupuncture, herbal medicine, and holistic healing.</p>
+                        <p>Our integrated approach combines ancient wisdom with modern understanding to help you achieve optimal health and wellness.</p>
+                        <p>At Natucure, we create personalized treatment plans for each patient, considering your unique constitution, lifestyle, and health goals. We're committed to providing compassionate care in a peaceful, healing environment.</p>
+                        <a href="#practitioner" class="link-arrow">Meet your practitioner <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                    </div>
+                </div>
+
+                <ul class="pillars">
+                    <li class="pillar" data-reveal>
+                        <span class="pillar-num" aria-hidden="true">I.</span>
+                        <h3>Root-cause care</h3>
+                        <p>Looking beyond symptoms to understand and address the underlying imbalance.</p>
+                    </li>
+                    <li class="pillar" data-reveal style="--d: 1">
+                        <span class="pillar-num" aria-hidden="true">II.</span>
+                        <h3>Tailored to you</h3>
+                        <p>Every plan considers your constitution, lifestyle, and health goals.</p>
+                    </li>
+                    <li class="pillar" data-reveal style="--d: 2">
+                        <span class="pillar-num" aria-hidden="true">III.</span>
+                        <h3>A peaceful space</h3>
+                        <p>Compassionate, attentive care in a calm and healing environment.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Treatments -->
+        <section class="section treatments" id="treatments" aria-labelledby="treatments-title">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <p class="kicker" data-reveal><span class="kicker-num">02</span>Treatments</p>
+                        <h2 class="section-title" id="treatments-title" data-reveal style="--d: 1">Care rooted in <em>Traditional Chinese Medicine</em></h2>
+                    </div>
+                    <p class="section-intro" data-reveal style="--d: 2">Each therapy can be offered on its own or combined as part of your personalized treatment plan.</p>
+                </div>
+
+                <ul class="service-grid">
+                    <li class="service" data-reveal>
+                        <div class="service-top">
+                            <svg class="i service-icon" aria-hidden="true"><use href="#i-needle"/></svg>
+                            <span class="service-num" aria-hidden="true">01</span>
+                        </div>
                         <h3>Acupuncture</h3>
                         <p>Traditional Chinese acupuncture to stimulate healing, reduce pain, and restore balance to your body's energy systems.</p>
-                    </div>
-                </div>
-                
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-mortar-pestle"></i>
-                    </div>
-                    <div class="service-content">
+                    </li>
+                    <li class="service" data-reveal style="--d: 1">
+                        <div class="service-top">
+                            <svg class="i service-icon" aria-hidden="true"><use href="#i-mortar"/></svg>
+                            <span class="service-num" aria-hidden="true">02</span>
+                        </div>
                         <h3>Herbal Medicine</h3>
                         <p>Customized herbal formulas tailored to your specific health needs and constitution.</p>
-                    </div>
-                </div>
-                
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-hand-holding-heart"></i>
-                    </div>
-                    <div class="service-content">
+                    </li>
+                    <li class="service" data-reveal style="--d: 2">
+                        <div class="service-top">
+                            <svg class="i service-icon" aria-hidden="true"><use href="#i-cup"/></svg>
+                            <span class="service-num" aria-hidden="true">03</span>
+                        </div>
                         <h3>Cupping Therapy</h3>
                         <p>An ancient therapy that uses suction to relieve muscle tension, improve circulation, and promote healing.</p>
-                    </div>
-                </div>
-                
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-bone"></i>
-                    </div>
-                    <div class="service-content">
-                        <h3>Musculoskeletal & Joint Pain Relief</h3>
+                    </li>
+                    <li class="service" data-reveal>
+                        <div class="service-top">
+                            <svg class="i service-icon" aria-hidden="true"><use href="#i-spine"/></svg>
+                            <span class="service-num" aria-hidden="true">04</span>
+                        </div>
+                        <h3>Musculoskeletal &amp; Joint Pain Relief</h3>
                         <p>Specialized treatments for chronic pain, arthritis, joint stiffness, and musculoskeletal disorders using integrative techniques.</p>
-                    </div>
-                </div>
-                
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-apple-alt"></i>
-                    </div>
-                    <div class="service-content">
+                    </li>
+                    <li class="service" data-reveal style="--d: 1">
+                        <div class="service-top">
+                            <svg class="i service-icon" aria-hidden="true"><use href="#i-apple"/></svg>
+                            <span class="service-num" aria-hidden="true">05</span>
+                        </div>
                         <h3>Nutritional Counseling</h3>
                         <p>Dietary guidance based on Traditional Chinese Medicine principles to support your healing journey.</p>
-                    </div>
-                </div>
-                
-                <div class="service-card">
-                    <div class="service-icon">
-                        <i class="fas fa-user-md"></i>
-                    </div>
-                    <div class="service-content">
-                        <h3>Consultation & Diagnosis</h3>
+                    </li>
+                    <li class="service" data-reveal style="--d: 2">
+                        <div class="service-top">
+                            <svg class="i service-icon" aria-hidden="true"><use href="#i-pulse"/></svg>
+                            <span class="service-num" aria-hidden="true">06</span>
+                        </div>
+                        <h3>Consultation &amp; Diagnosis</h3>
                         <p>Comprehensive health assessment using TCM diagnostic methods to create your personalized treatment plan.</p>
+                    </li>
+                </ul>
+
+                <div class="treatments-cta" data-reveal>
+                    <p>Not sure where to start?</p>
+                    <a href="#contact" class="btn btn-light">Book a Consultation <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- First visit (draft copy: adjust to match how your appointments run) -->
+        <section class="section visit" id="first-visit" aria-labelledby="visit-title">
+            <div class="container">
+                <div class="section-head">
+                    <div>
+                        <p class="kicker" data-reveal><span class="kicker-num">03</span>Your first visit</p>
+                        <h2 class="section-title" id="visit-title" data-reveal style="--d: 1">What to <em>expect</em></h2>
+                    </div>
+                    <p class="section-intro" data-reveal style="--d: 2">From your first conversation to ongoing care, every step is centred on your health and your goals.</p>
+                </div>
+
+                <div class="visit-grid">
+                    <figure class="visit-media" data-reveal>
+                        <!-- Placeholder photo (Unsplash, Kimiya Sabbaghan). Replace with your own clinic photography. -->
+                        <img src="https://images.unsplash.com/photo-1700142360833-7ceb10b3f734?auto=format&fit=crop&crop=focalpoint&fp-x=0.56&fp-y=0.5&q=80&w=900&h=1125"
+                             srcset="https://images.unsplash.com/photo-1700142360833-7ceb10b3f734?auto=format&fit=crop&crop=focalpoint&fp-x=0.56&fp-y=0.5&q=80&w=600&h=750 600w,
+                                     https://images.unsplash.com/photo-1700142360833-7ceb10b3f734?auto=format&fit=crop&crop=focalpoint&fp-x=0.56&fp-y=0.5&q=80&w=900&h=1125 900w,
+                                     https://images.unsplash.com/photo-1700142360833-7ceb10b3f734?auto=format&fit=crop&crop=focalpoint&fp-x=0.56&fp-y=0.5&q=80&w=1200&h=1500 1200w"
+                             sizes="(max-width: 1024px) 100vw, 30rem"
+                             width="900" height="1125"
+                             alt="An acupuncturist gently placing a needle in a patient's forearm during a treatment"
+                             loading="lazy" decoding="async">
+                    </figure>
+
+                    <ol class="steps">
+                        <li class="step" data-reveal>
+                            <span class="step-num" aria-hidden="true">01</span>
+                            <div>
+                                <h3>Book your visit</h3>
+                                <p>Call during business hours or send a request through the booking form below, and we'll find a time that suits you.</p>
+                            </div>
+                        </li>
+                        <li class="step" data-reveal>
+                            <span class="step-num" aria-hidden="true">02</span>
+                            <div>
+                                <h3>Consultation &amp; assessment</h3>
+                                <p>A comprehensive health assessment using TCM diagnostic methods to understand your health history, concerns, and goals.</p>
+                            </div>
+                        </li>
+                        <li class="step" data-reveal>
+                            <span class="step-num" aria-hidden="true">03</span>
+                            <div>
+                                <h3>Your personalized plan</h3>
+                                <p>Together, we create a treatment plan tailored to your constitution, lifestyle, and health goals.</p>
+                            </div>
+                        </li>
+                        <li class="step" data-reveal>
+                            <span class="step-num" aria-hidden="true">04</span>
+                            <div>
+                                <h3>Treatment &amp; ongoing care</h3>
+                                <p>Treatment begins, and your plan is reviewed and adjusted as your health changes over time.</p>
+                            </div>
+                        </li>
+                    </ol>
+                </div>
+            </div>
+        </section>
+
+        <!-- Practitioner -->
+        <section class="section practitioner" id="practitioner" aria-labelledby="practitioner-title">
+            <div class="container practitioner-grid">
+                <div class="portrait" data-reveal>
+                    <!-- Replace the monogram with a portrait, e.g. <img src="images/dong-li.jpg" alt="Dong Li"> -->
+                    <span class="portrait-monogram" aria-hidden="true">DL</span>
+                </div>
+
+                <div class="practitioner-copy">
+                    <p class="kicker" data-reveal><span class="kicker-num">04</span>Our practitioner</p>
+                    <h2 class="section-title" id="practitioner-title" data-reveal style="--d: 1">Dong Li</h2>
+                    <p class="practitioner-role" data-reveal style="--d: 2">Acupuncturist &amp; Traditional Chinese Herbal Medicine Practitioner</p>
+                    <div class="practitioner-bio" data-reveal style="--d: 3">
+                        <p>With over 15 years of clinical experience, Dong Li is a skilled practitioner dedicated to providing exceptional care through Traditional Chinese Medicine. She holds a Master's degree in Traditional Chinese Medicine and provides individualized care in accordance with Ontario practice standards.</p>
+                        <h3 class="focus-title">Dong specializes in</h3>
+                        <ul class="focus-list">
+                            <li>Chronic pain management and musculoskeletal disorders</li>
+                            <li>Stress reduction and emotional wellness</li>
+                            <li>Digestive health and autoimmune conditions</li>
+                            <li>Women's health and hormonal balance</li>
+                            <li>Preventive wellness and longevity</li>
+                        </ul>
+                        <p>Her approach combines meticulous diagnosis with compassionate care, ensuring each treatment is tailored to your unique needs. Dong believes in empowering patients through education and collaborative healing.</p>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- About Section -->
-    <section class="section about" id="about">
-        <div class="container">
-            <div class="section-title">
-                <h2>About Our Clinic</h2>
-            </div>
-            
-            <div class="about-content">
-                <div class="about-text">
-                    <h3>Holistic Healing Since 2010</h3>
-                    <p>Natucure Acupuncture & Herbal Medicine Clinic was founded with a vision to bring authentic Traditional Chinese Medicine to our community. Our practitioner has over 15 years of experience in acupuncture, herbal medicine, and holistic healing.</p>
-                    <p>We believe in treating the root cause of illness, not just the symptoms. Our integrated approach combines ancient wisdom with modern understanding to help you achieve optimal health and wellness.</p>
-                    <p>At Natucure, we create personalized treatment plans for each patient, considering your unique constitution, lifestyle, and health goals. We're committed to providing compassionate care in a peaceful, healing environment.</p>
-                    <a href="#contact" class="btn about-cta">Visit Our Clinic</a>
+        <!-- FAQ (draft answers: review before publishing) -->
+        <section class="section faq" id="faq" aria-labelledby="faq-title">
+            <div class="container faq-grid">
+                <div class="faq-aside">
+                    <p class="kicker" data-reveal><span class="kicker-num">05</span>FAQ</p>
+                    <h2 class="section-title" id="faq-title" data-reveal style="--d: 1">Questions, <em>answered</em></h2>
+                    <p data-reveal style="--d: 2">Have a question that isn't covered here? Send us a note through the booking form and we'll be glad to help.</p>
                 </div>
-                
-                <div class="about-image">
-                    <img src="https://images.unsplash.com/photo-1551601651-2a8555f1a136?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=800&q=80" alt="Natucure Clinic Interior">
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Practitioner Section -->
-    <section class="section" id="practitioner">
-        <div class="container">
-            <div class="section-title">
-                <h2>Meet Our Practitioner</h2>
-            </div>
-            
-            <div class="practitioner-single">
-                <div class="practitioner-img">
-                    <i class="fas fa-user-md"></i>
+                <div class="faq-list" data-reveal style="--d: 1">
+                    <details class="faq-item" name="faq">
+                        <summary><span>What happens at my first appointment?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+                        <div class="faq-answer">
+                            <p>Your first visit begins with a consultation and health assessment using TCM diagnostic methods. From there, we'll discuss a personalized treatment plan with you.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item" name="faq">
+                        <summary><span>Does acupuncture hurt?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+                        <div class="faq-answer">
+                            <p>Acupuncture needles are very fine, much thinner than the needles used for injections or blood tests. Sensations vary from person to person, and your comfort is a priority throughout every treatment.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item" name="faq">
+                        <summary><span>How many treatments will I need?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+                        <div class="faq-answer">
+                            <p>It depends on your health concerns, history, and goals. A recommended plan will be discussed with you after your initial consultation.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item" name="faq">
+                        <summary><span>Is treatment covered by my insurance?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+                        <div class="faq-answer">
+                            <p>Extended health benefit coverage varies by plan; please confirm eligibility with your provider.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item" name="faq">
+                        <summary><span>What should I wear or bring?</span><span class="faq-icon" aria-hidden="true"></span></summary>
+                        <div class="faq-answer">
+                            <p>Wear loose, comfortable clothing, and bring a list of any medications or supplements you're currently taking.</p>
+                        </div>
+                    </details>
                 </div>
-                <div class="practitioner-info">
-                    <h3>Dong Li</h3>
-                    <span class="title">Acupuncturist & Traditional Chinese Herbal Medicine Practitioner</span>
-                    <p>With over 15 years of clinical experience, Dong Li is a skilled practitioner dedicated to providing exceptional care through Traditional Chinese Medicine. She holds a Master's degree in Traditional Chinese Medicine and provides individualized care in accordance with Ontario practice standards.</p>
-                    
-                    <p>Dong specializes in:</p>
-                    <ul>
-                        <li>Chronic pain management and musculoskeletal disorders</li>
-                        <li>Stress reduction and emotional wellness</li>
-                        <li>Digestive health and autoimmune conditions</li>
-                        <li>Women's health and hormonal balance</li>
-                        <li>Preventive wellness and longevity</li>
-                    </ul>
-                    
-                    <p>Her approach combines meticulous diagnosis with compassionate care, ensuring each treatment is tailored to your unique needs. Dong believes in empowering patients through education and collaborative healing.</p>
-                </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Contact Section -->
-    <section class="section contact" id="contact">
-        <div class="container">
-            <div class="section-title">
-                <h2>Contact Us</h2>
-            </div>
-            
-            <div class="contact-container">
+        <!-- Contact -->
+        <section class="section contact" id="contact" aria-labelledby="contact-title">
+            <div class="container contact-grid">
                 <div class="contact-info">
-                    <h3>Visit Our Clinic</h3>
-                    <p>We welcome you to experience natural healing at our serene clinic. Schedule your consultation today.</p>
-                    
-                    <div class="contact-details">
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-map-marker-alt"></i>
-                            </div>
-                            <div>
-                                <h4>Address</h4>
-                                <p>Ontario, Canada<br>Clinic address coming soon</p>
-                            </div>
+                    <p class="kicker" data-reveal><span class="kicker-num">06</span>Contact</p>
+                    <h2 class="section-title" id="contact-title" data-reveal style="--d: 1">Visit our <em>clinic</em></h2>
+                    <p class="contact-intro" data-reveal style="--d: 2">We welcome you to experience natural healing at our serene clinic. Schedule your consultation today.</p>
+
+                    <dl class="details" data-reveal style="--d: 3">
+                        <div class="detail">
+                            <dt>Address</dt>
+                            <dd>Ontario, Canada<br><span class="muted">Clinic address coming soon</span></dd>
                         </div>
-                        
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-phone"></i>
-                            </div>
-                            <div>
-                                <h4>Phone</h4>
-                                <p>Phone number coming soon</p>
-                            </div>
+                        <div class="detail">
+                            <dt>Phone</dt>
+                            <dd><span class="muted">Phone number coming soon</span></dd>
                         </div>
-                        
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-clock"></i>
-                            </div>
-                            <div>
-                                <h4>Hours</h4>
-                                <p>Mon-Fri: 9:00 a.m.-6:00 p.m.<br>Sat: 9:00 a.m.-2:00 p.m.<br>Sun: Closed</p>
-                            </div>
+                        <div class="detail">
+                            <dt>Hours</dt>
+                            <dd>
+                                <ul class="hours">
+                                    <li><span>Monday – Friday</span><span>9:00 a.m.–6:00 p.m.</span></li>
+                                    <li><span>Saturday</span><span>9:00 a.m.–2:00 p.m.</span></li>
+                                    <li><span>Sunday</span><span class="muted">Closed</span></li>
+                                </ul>
+                            </dd>
                         </div>
-                        
-                        <div class="contact-item">
-                            <div class="contact-icon">
-                                <i class="fas fa-calendar-check"></i>
-                            </div>
-                            <div>
-                                <h4>Appointments</h4>
-                                <p>Call during business hours to schedule your consultation. Extended health benefit coverage varies by plan; please confirm eligibility with your provider.</p>
-                            </div>
+                        <div class="detail">
+                            <dt>Appointments</dt>
+                            <dd>Call during business hours to schedule your consultation. Extended health benefit coverage varies by plan; please confirm eligibility with your provider.</dd>
                         </div>
-                    </div>
+                    </dl>
                 </div>
-                
-                <div class="contact-form">
-                    <h3>Book an Appointment</h3>
-                    <!-- REPLACE your-email@example.com WITH YOUR ACTUAL EMAIL -->
-                    <form id="appointmentForm" action="startshinny@gmail.com" method="post" enctype="text/plain">
-                        <!-- Email Subject -->
+
+                <div class="booking" data-reveal style="--d: 1">
+                    <h3>Book an appointment</h3>
+                    <p class="booking-sub">Share a few details and your preferred date, and we'll be in touch to confirm.</p>
+
+                    <!-- Requests are emailed to the address set in clinicEmail in the script below -->
+                    <form id="appointmentForm" action="mailto:startshinny@gmail.com" method="post" enctype="text/plain">
                         <input type="hidden" name="subject" value="Natucure Appointment Request">
-                        
-                        <div class="form-group">
-                            <label for="name">Full Name *</label>
-                            <input type="text" id="name" name="name" class="form-control" required>
+
+                        <div class="form-grid">
+                            <div class="field">
+                                <label for="name">Full name <span class="req" aria-hidden="true">*</span></label>
+                                <input type="text" id="name" name="name" class="input" autocomplete="name" required>
+                            </div>
+                            <div class="field">
+                                <label for="phone">Phone <span class="req" aria-hidden="true">*</span></label>
+                                <input type="tel" id="phone" name="phone" class="input" autocomplete="tel" required>
+                            </div>
+                            <div class="field">
+                                <label for="service">Service <span class="req" aria-hidden="true">*</span></label>
+                                <select id="service" name="service" class="input" required>
+                                    <option value="">Select a service</option>
+                                    <option value="Initial Consultation">Initial Consultation</option>
+                                    <option value="Acupuncture">Acupuncture</option>
+                                    <option value="Herbal Medicine">Herbal Medicine</option>
+                                    <option value="Cupping Therapy">Cupping Therapy</option>
+                                    <option value="Pain Relief">Musculoskeletal &amp; Joint Pain Relief</option>
+                                    <option value="Nutritional Counseling">Nutritional Counseling</option>
+                                    <option value="Not sure yet">Not sure yet</option>
+                                </select>
+                            </div>
+                            <div class="field">
+                                <label for="preferred-date">Preferred date</label>
+                                <input type="date" id="preferred-date" name="preferred-date" class="input">
+                            </div>
+                            <div class="field field-full">
+                                <label for="message">Health concerns or requests</label>
+                                <textarea id="message" name="message" class="input" rows="4" placeholder="Tell us a little about what you'd like help with…"></textarea>
+                            </div>
                         </div>
-                        
-                        <div class="form-group">
-                            <label for="phone">Phone Number *</label>
-                            <input type="tel" id="phone" name="phone" class="form-control" required>
+
+                        <div class="form-foot">
+                            <p class="form-note">Submitting opens your email app with your request ready to send.</p>
+                            <button type="submit" class="btn btn-primary">Send Request <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></button>
                         </div>
-                        
-                        <div class="form-group">
-                            <label for="service">Service Interested In *</label>
-                            <select id="service" name="service" class="form-control" required>
-                                <option value="">Select a service</option>
-                                <option value="Acupuncture">Acupuncture</option>
-                                <option value="Herbal Medicine">Herbal Medicine</option>
-                                <option value="Cupping Therapy">Cupping Therapy</option>
-                                <option value="Pain Relief">Musculoskeletal & Joint Pain Relief</option>
-                                <option value="Initial Consultation">Initial Consultation</option>
-                            </select>
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="preferred-date">Preferred Date</label>
-                            <input type="date" id="preferred-date" name="preferred-date" class="form-control">
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="message">Health Concerns or Specific Requests</label>
-                            <textarea id="message" name="message" class="form-control" placeholder="Tell us about your health concerns or specific requests..."></textarea>
-                        </div>
-                        
-                        <p class="form-note">Note: Submitting this form will open your email client to send us your information.</p>
-                        
-                        <button type="submit" class="btn">Submit Appointment Request</button>
+                        <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
                     </form>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <!-- Footer -->
-    <footer>
+    <footer class="site-footer">
         <div class="container">
-            <div class="footer-container">
-                <div class="footer-column">
-                    <div class="footer-logo">
-                        <div class="logo-icon">
-                            <i class="fas fa-leaf"></i>
-                        </div>
-                        <div class="logo-text">
-                            <h1>Natucure</h1>
-                            <p>Acupuncture & Herbal Medicine Clinic</p>
-                        </div>
-                    </div>
+            <div class="footer-cta">
+                <p class="footer-statement">We look forward to supporting your <em>health journey.</em></p>
+                <a href="#contact" class="btn btn-light">Book an Appointment <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#top" class="brand">
+                        <svg class="i brand-mark" aria-hidden="true"><use href="#i-ginkgo"/></svg>
+                        <span class="brand-text">
+                            <span class="brand-name">Natucure</span>
+                            <span class="brand-tagline">Acupuncture &amp; Herbal Medicine</span>
+                        </span>
+                    </a>
                     <p>Providing natural, holistic healing through the ancient arts of acupuncture and herbal medicine.</p>
                 </div>
-                
-                <div class="footer-column">
-                    <h3>Quick Links</h3>
+
+                <nav aria-label="Footer">
+                    <h2 class="footer-heading">Explore</h2>
                     <ul class="footer-links">
-                        <li><a href="#home">Home</a></li>
-                        <li><a href="#about">About Us</a></li>
-                        <li><a href="#services">Our Services</a></li>
-                        <li><a href="#practitioner">Our Practitioner</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#treatments">Treatments</a></li>
+                        <li><a href="#first-visit">Your First Visit</a></li>
+                        <li><a href="#practitioner">Practitioner</a></li>
+                        <li><a href="#faq">FAQ</a></li>
                         <li><a href="#contact">Contact</a></li>
                     </ul>
-                </div>
-                
-                <div class="footer-column">
-                    <h3>Our Services</h3>
-                    <ul class="footer-links">
-                        <li><a href="#services">Acupuncture</a></li>
-                        <li><a href="#services">Herbal Medicine</a></li>
-                        <li><a href="#services">Cupping Therapy</a></li>
-                        <li><a href="#services">Pain Relief</a></li>
-                        <li><a href="#services">Nutritional Counseling</a></li>
+                </nav>
+
+                <div>
+                    <h2 class="footer-heading">Hours</h2>
+                    <ul class="footer-hours">
+                        <li><span>Monday – Friday</span><span>9:00 a.m.–6:00 p.m.</span></li>
+                        <li><span>Saturday</span><span>9:00 a.m.–2:00 p.m.</span></li>
+                        <li><span>Sunday</span><span>Closed</span></li>
                     </ul>
                 </div>
-                
-                <div class="footer-column">
-                    <h3>Connect With Us</h3>
-                    <div class="social-links">
-                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
-                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
-                        <a href="#" class="social-link social-link-last"><i class="fab fa-yelp"></i></a>
-                    </div>
-                    <p class="footer-note footer-note-first">For appointments, please contact the clinic once the Ontario phone number is available.</p>
-                    <p class="footer-note">We look forward to supporting your health journey.</p>
+
+                <div>
+                    <h2 class="footer-heading">Connect</h2>
+                    <!-- Add your profile URLs -->
+                    <ul class="footer-links">
+                        <li><a href="#">Facebook <svg class="i" aria-hidden="true"><use href="#i-arrow-out"/></svg></a></li>
+                        <li><a href="#">Instagram <svg class="i" aria-hidden="true"><use href="#i-arrow-out"/></svg></a></li>
+                        <li><a href="#">Yelp <svg class="i" aria-hidden="true"><use href="#i-arrow-out"/></svg></a></li>
+                    </ul>
+                    <p class="footer-note">For appointments, please contact the clinic once the Ontario phone number is available.</p>
                 </div>
             </div>
-            
-            <div class="copyright">
-                <p>&copy; 2023 Natucure Acupuncture & Herbal Medicine Clinic. All rights reserved.</p>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="year">2026</span> Natucure Acupuncture &amp; Herbal Medicine Clinic. All rights reserved.</p>
+                <a href="#top" class="to-top">Back to top <svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
             </div>
         </div>
     </footer>
 
     <script>
-        // Mobile menu toggle
-        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
-        const mainNav = document.getElementById('mainNav');
-        // Accessibility attributes
-        mobileMenuBtn.setAttribute('aria-controls', 'mainNav');
-        mobileMenuBtn.setAttribute('aria-expanded', 'false');
-        mobileMenuBtn.setAttribute('aria-label', 'Toggle navigation');
+        (function () {
+            const root = document.documentElement;
+            const header = document.getElementById('siteHeader');
+            const nav = document.getElementById('siteNav');
+            const menuToggle = document.getElementById('menuToggle');
+            const pageRegions = [document.getElementById('main'), document.querySelector('.site-footer')];
+            const desktop = window.matchMedia('(min-width: 1025px)');
 
-        function openMenu() {
-            mainNav.classList.add('active');
-            const icon = mobileMenuBtn.querySelector('i');
-            icon.classList.remove('fa-bars');
-            icon.classList.add('fa-times');
-            mobileMenuBtn.setAttribute('aria-expanded', 'true');
-        }
-
-        function closeMenu() {
-            mainNav.classList.remove('active');
-            const icon = mobileMenuBtn.querySelector('i');
-            icon.classList.remove('fa-times');
-            icon.classList.add('fa-bars');
-            mobileMenuBtn.setAttribute('aria-expanded', 'false');
-            mobileMenuBtn.focus();
-        }
-
-        mobileMenuBtn.addEventListener('click', function(e) {
-            if (mainNav.classList.contains('active')) {
-                closeMenu();
-            } else {
-                openMenu();
+            // Frosted header once the page has scrolled
+            function updateHeader() {
+                header.classList.toggle('is-scrolled', window.scrollY > 8);
             }
-        });
+            updateHeader();
+            window.addEventListener('scroll', updateHeader, { passive: true });
 
-        // Close menu when clicking outside or pressing Escape
-        document.addEventListener('click', function(e) {
-            if (mainNav.classList.contains('active') && !mainNav.contains(e.target) && !mobileMenuBtn.contains(e.target)) {
-                closeMenu();
-            }
-        });
+            // Mobile menu
+            function setMenu(open, returnFocus) {
+                nav.classList.toggle('is-open', open);
+                root.classList.toggle('menu-open', open);
+                menuToggle.setAttribute('aria-expanded', String(open));
+                // Keep keyboard focus inside the menu while it covers the page
+                pageRegions.forEach(function (region) { region.inert = open; });
 
-        document.addEventListener('keydown', function(e) {
-            if (e.key === 'Escape' && mainNav.classList.contains('active')) {
-                closeMenu();
-            }
-        });
-        
-        // Smooth scrolling for navigation links
-        document.querySelectorAll('nav a').forEach(anchor => {
-            anchor.addEventListener('click', function(e) {
-                e.preventDefault();
-                
-                const targetId = this.getAttribute('href');
-                if(targetId === '#home') {
-                    window.scrollTo({top: 0, behavior: 'smooth'});
-                } else {
-                    const targetElement = document.querySelector(targetId);
-                    if(targetElement) {
-                        window.scrollTo({
-                            top: targetElement.offsetTop - 80,
-                            behavior: 'smooth'
-                        });
-                    }
+                if (open) {
+                    nav.querySelector('a').focus();
+                } else if (returnFocus) {
+                    menuToggle.focus();
                 }
-                
-                // Close mobile menu if open
-                if(mainNav.classList.contains('active')) {
-                    mainNav.classList.remove('active');
-                    const icon = mobileMenuBtn.querySelector('i');
-                    icon.classList.remove('fa-times');
-                    icon.classList.add('fa-bars');
+            }
+
+            menuToggle.addEventListener('click', function () {
+                setMenu(!nav.classList.contains('is-open'), true);
+            });
+
+            nav.addEventListener('click', function (e) {
+                if (e.target.closest('a') && nav.classList.contains('is-open')) {
+                    setMenu(false, false);
                 }
             });
-        });
-        
-        // Set minimum date for appointment to today
-        const today = new Date().toISOString().split('T')[0];
-        document.getElementById('preferred-date').setAttribute('min', today);
-        
-        // Update copyright year
-        document.querySelector('.copyright p').innerHTML = `&copy; ${new Date().getFullYear()} Natucure Acupuncture & Herbal Medicine Clinic. All rights reserved.`;
-        
-        // Build and open a mailto: link with the form data so the user's email client opens for review
-        document.getElementById('appointmentForm').addEventListener('submit', function(e) {
-            e.preventDefault();
 
-            // Collect and validate required fields
-            const name = document.getElementById('name').value.trim();
-            const phone = document.getElementById('phone').value.trim();
-            const service = document.getElementById('service').value.trim();
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && nav.classList.contains('is-open')) {
+                    setMenu(false, true);
+                }
+            });
 
-            if (!name || !phone || !service) {
-                alert('Please fill in all required fields (marked with *)');
-                return false;
-            }
+            desktop.addEventListener('change', function (e) {
+                if (e.matches && nav.classList.contains('is-open')) {
+                    setMenu(false, false);
+                }
+            });
 
-            // Optional fields
-            const preferredDate = document.getElementById('preferred-date').value.trim();
-            const message = document.getElementById('message').value.trim();
+            // Highlight the nav link for the section in view
+            const navLinks = Array.from(nav.querySelectorAll('.nav-list a'));
+            const spy = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (!entry.isIntersecting) return;
+                    navLinks.forEach(function (link) {
+                        link.classList.toggle('is-active', link.getAttribute('href') === '#' + entry.target.id);
+                    });
+                });
+            }, { rootMargin: '-45% 0px -50% 0px' });
+            document.querySelectorAll('main section[id]').forEach(function (section) { spy.observe(section); });
 
-            // Subject from hidden input (fallback to default)
-            const subjectInput = document.querySelector('input[name="subject"]');
-            const subject = subjectInput ? subjectInput.value : 'Natucure Appointment Request';
+            // Fade sections in as they scroll into view
+            const revealObserver = new IntersectionObserver(function (entries) {
+                entries.forEach(function (entry) {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        revealObserver.unobserve(entry.target);
+                    }
+                });
+            }, { rootMargin: '0px 0px -8% 0px', threshold: 0.1 });
+            document.querySelectorAll('[data-reveal]').forEach(function (el) { revealObserver.observe(el); });
 
-            // Build the email body with line breaks
-            const lines = [
-                `Full Name: ${name}`,
-                `Phone: ${phone}`,
-                `Service Interested In: ${service}`,
-                `Preferred Date: ${preferredDate || 'N/A'}`,
-                `Health Concerns / Notes: ${message || 'N/A'}`
-            ];
-            const body = lines.join('\r\n'); // CRLF for email bodies
+            // Earliest selectable appointment date is today (local time)
+            const now = new Date();
+            const pad = function (n) { return String(n).padStart(2, '0'); };
+            document.getElementById('preferred-date').min = now.getFullYear() + '-' + pad(now.getMonth() + 1) + '-' + pad(now.getDate());
 
-            // Build mailto URL (mailto:to?subject=...&body=...)
-            const to = 'startshinny@gmail.com'; // destination email
-            const mailto = `mailto:${encodeURIComponent(to)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+            document.getElementById('year').textContent = now.getFullYear();
 
-            // Ask user before opening mail client (optional) and then open the mail client
-            const confirmOpen = confirm('An email window will open in your default mail client so you can review and send the appointment request. Proceed?');
-            if (!confirmOpen) return false;
+            // Build a mailto: link from the form so the visitor's email app opens ready to send
+            const clinicEmail = 'startshinny@gmail.com';
+            const form = document.getElementById('appointmentForm');
+            const formStatus = document.getElementById('formStatus');
 
-            // Use window.location.href which works reliably to open the user's mail client
-            window.location.href = mailto;
-        });
+            form.addEventListener('submit', function (e) {
+                e.preventDefault();
+
+                // Treat whitespace-only answers as empty so the browser flags them
+                ['name', 'phone', 'message'].forEach(function (id) {
+                    const field = document.getElementById(id);
+                    field.value = field.value.trim();
+                });
+                if (!form.reportValidity()) return;
+
+                const data = new FormData(form);
+                const subject = data.get('subject') || 'Natucure Appointment Request';
+                const body = [
+                    'Full Name: ' + data.get('name'),
+                    'Phone: ' + data.get('phone'),
+                    'Service Interested In: ' + data.get('service'),
+                    'Preferred Date: ' + (data.get('preferred-date') || 'N/A'),
+                    'Health Concerns / Notes: ' + (data.get('message') || 'N/A')
+                ].join('\r\n');
+
+                window.location.href = 'mailto:' + clinicEmail + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+
+                formStatus.innerHTML = 'Your email app should open with your request ready to send. If nothing happens, email us directly at <a href="mailto:' + clinicEmail + '">' + clinicEmail + '</a>.';
+            });
+        })();
     </script>
 </body>
 </html>
